@@ -37,12 +37,13 @@ A Vale alert remains on the posted hook ("fall into a trap of infinite doors"). 
 
 Preview URL: https://evanmack45.github.io/small-odd-web-preview/
 Repo: https://github.com/evanmack45/small-odd-web-preview
-Content commit: a33f6f6593e9d3e0aab467811bbad24524b7f73c (this log is a follow-up commit on main).
-Pages: main, path /, no CNAME, https enforced. Build was `built a33f6f6`. Live index.html is byte-identical to the repo. Grep of the live HTML for TODO: none.
+Form-on commit: 9c8b6fc7ed2a950e657f46e49de0b2d992318e21
+Guard-URL follow-up: aab9a6a722df41f5725516ad3922c4add954a4a0 (this log is a later follow-up on main).
+Pages: main, path /, no CNAME. Live HTML and signup.js are byte-identical to the repo after `built aab9a6a`.
 
-Official measure.js on the live URL (Sat 11/28/2026, America/Chicago, after the contact-line change):
-- 390: total 143, fold 47, screens 1.9, words/screen 75
-- 1280: total 143, fold 47, screens 1.8, words/screen 79
+Official measure.js on the live URL (Sat 11/28/2026, America/Chicago, form enabled):
+- 390: total 136, fold 47, screens 1.9, words/screen 72
+- 1280: total 136, fold 47, screens 1.8, words/screen 76
 
 Shears sweep on the live URL:
 - fold prose 37 / 37 (cap 40) at 390 and 1280
@@ -50,11 +51,14 @@ Shears sweep on the live URL:
 - hero 0.616114 (390×520)
 - tapsFail 0, overflow 0, logo=svg-lockup
 
-Link-outs, all 200 after redirects: https://crawlerzoo.com/, https://x.com/smalloddweb, https://x.com/i/status/2126715608280821798. Footer mailto is hello@cleverdates.com. No dead links.
+Link-outs, all 200 after redirects: https://crawlerzoo.com/, https://x.com/smalloddweb, https://x.com/i/status/2126715608280821798. Footer mailto is hello@cleverdates.com. No dead links. No new curated posts (log still has only Crawler Zoo; live account still has 4 posts).
 
-visual-qa-gate: PASS (no P0). Out: /workspace/mason/scan-pass-qa/sow-preview-v2b/. Lighthouse mobile: performance 100, accessibility 100, best-practices 100, SEO 66 (the noindex). LCP 1.1s, CLS 0, TBT 0ms, 107 KiB.
+visual-qa-gate: PASS (no P0). Out: /workspace/mason/scan-pass-qa/sow-preview-kit/. Lighthouse mobile: performance 100, accessibility 100, best-practices 100, SEO 66 (the noindex). LCP 1.4s, CLS 0, TBT 0ms, 107 KiB.
 
-Looked-at fold shots:
-- /workspace/mason/scan-pass-shots/order-sow/v2b-live-390.png and v2b-live-1280.png
+Looked-at shots:
+- /workspace/mason/scan-pass-shots/order-sow/v2c-live-390.png and v2c-live-1280.png (folds)
+- /workspace/mason/scan-pass-shots/order-sow/v2c-form-390.png and v2c-form-1280.png (enabled form)
+- /workspace/mason/scan-pass-shots/order-sow/v2c-thanks.png (thank-you state after the first live form test)
 - gate phone and desktop fold + scroll shots in the out folder
-Phone and desktop folds are unchanged from v2 (credit and sign-up stay below the official folds). Footer now shows the removal question plus hello@cleverdates.com. The sign-up button is still disabled. No new curated posts had landed when this was checked (log still has only Crawler Zoo; live account still has 4 posts).
+
+The sign-up button is enabled. The thank-you shot shows “Check your email to confirm.” after the first test; that test's JSON body was `status: "quarantined"`, which is why the fetch handler was then changed to follow Kit's guard URL instead of showing thank-you in that case.
