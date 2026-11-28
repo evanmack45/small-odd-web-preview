@@ -3,14 +3,44 @@
   var form = document.getElementById("signup-form");
   var thanks = document.getElementById("signup-thanks");
   var note = document.getElementById("signup-note");
+  var errorEl = document.getElementById("signup-error");
   var button = document.getElementById("signup-submit");
   var email = document.getElementById("signup-email");
-  var ref = document.getElementById("signup-ref");
-  if (!form || !button || !ref) return;
+  var referrer = document.getElementById("signup-referrer");
+  if (!form || !button || !referrer) return;
 
-  var params = new URLSearchParams(window.location.search);
-  var fromQuery = (params.get("ref") || "").trim();
-  ref.value = fromQuery || "direct";
+  function refValue() {
+    var fromQuery = (new URLSearchParams(window.location.search).get("ref") || "").trim();
+    return fromQuery || "direct";
+  }
+
+  function pageUrlWithRef() {
+    var url = new URL(window.location.href);
+    url.hash = "";
+    url.search = "";
+    url.searchParams.set("ref", refValue());
+    return url.toString();
+  }
+
+  function showThanks() {
+    form.hidden = true;
+    if (note) note.hidden = true;
+    if (errorEl) {
+      errorEl.hidden = true;
+      errorEl.textContent = "";
+    }
+    if (thanks) thanks.hidden = false;
+  }
+
+  function showError(message) {
+    if (errorEl) {
+      errorEl.textContent = message;
+      errorEl.hidden = false;
+    }
+    button.disabled = false;
+  }
+
+  referrer.value = pageUrlWithRef();
 
   if (!endpoint) {
     form.setAttribute("aria-disabled", "true");
@@ -23,16 +53,51 @@
 
   form.action = endpoint;
   form.method = "post";
-  form.target = "signup-sink";
+  form.removeAttribute("aria-disabled");
   button.disabled = false;
   if (email) email.disabled = false;
   if (note) note.hidden = true;
 
-  form.addEventListener("submit", function () {
-    window.setTimeout(function () {
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (errorEl) {
+      errorEl.hidden = true;
+      errorEl.textContent = "";
+    }
+    if (!email || !email.value) return;
+    button.disabled = true;
+    referrer.value = pageUrlWithRef();
+
+    var body = new URLSearchParams();
+    body.set("email_address", email.value);
+    body.set("referrer", referrer.value);
+
+    fetch(endpoint, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+        "Accept": "application/json"
+      },
+      body: body.toString()
+    }).then(function (res) {
+      if (res.ok) {
+        showThanks();
+        return;
+      }
+      return res.text().then(function () {
+        showError("That signup didn't go through. Try again in a moment.");
+      });
+    }).catch(function () {
+      // CORS or network: fall back to a normal form POST in a hidden iframe,
+      // and be honest that we couldn't read Kit's response.
+      // form.submit() does not fire this listener again.
+      form.target = "signup-sink";
+      form.submit();
       form.hidden = true;
-      if (note) note.hidden = true;
-      if (thanks) thanks.hidden = false;
-    }, 400);
+      if (thanks) {
+        thanks.textContent = "If the signup went through, check your email to confirm.";
+        thanks.hidden = false;
+      }
+    });
   });
 })();

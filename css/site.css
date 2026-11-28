@@ -210,6 +210,7 @@ h1 {
   font-size: 0.95rem;
 }
 .thanks { color: #f2efe8; }
+.signup-error { margin: 12px 0 0; color: #ffb4a0; font-size: 0.95rem; }
 .removal { color: #d5d0c6; }
 
 .list {

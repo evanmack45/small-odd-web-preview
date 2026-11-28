@@ -60,16 +60,17 @@
 
     <section class="signup" id="signup" aria-labelledby="signup-title">
       <h2 id="signup-title">The 5 best small, odd sites, once a week.</h2>
-      <form id="signup-form" action="#" method="post">
+      <form id="signup-form" action="https://app.kit.com/forms/10255637/subscriptions" method="post">
         <label for="signup-email">Email</label>
         <div class="signup-row">
-          <input id="signup-email" name="email" type="email" autocomplete="email" required>
-          <input type="hidden" id="signup-ref" name="ref" value="direct">
+          <input id="signup-email" name="email_address" type="email" autocomplete="email" required>
+          <input type="hidden" id="signup-referrer" name="referrer" value="">
           <button class="go" id="signup-submit" type="submit">Get the list</button>
         </div>
         <p class="fine">We'll send that list once a week. You can unsubscribe at any time.</p>
       </form>
-      <p id="signup-thanks" class="thanks" hidden>Thanks. You're on the list.</p>
+      <p id="signup-thanks" class="thanks" hidden>Check your email to confirm.</p>
+      <p id="signup-error" class="signup-error" hidden></p>
       <p id="signup-note" class="signup-note" hidden>Sign-up isn't collecting addresses on this preview.</p>
       <iframe name="signup-sink" title="Sign-up response" hidden></iframe>
     </section>
