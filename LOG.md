@@ -21,9 +21,7 @@ Every remaining item in `queue.md` and `queue-31-60.md`, and every `posts-ready.
 
 ## Removal line and contact
 
-The footer has the visible line: "Made this? Want it removed or credited differently? TODO: contact address not confirmed."
-
-`smalloddweb@cleverdates.com` is not a confirmed alias in `/workspace/dash` notes. GROWTH-PLAN says to use a new alias on the cleverdates.com ImprovMX catch-all, and BOARD records that `totalmonthly@cleverdates.com` works on that catch-all. Flare's Nov 27 note says this exact address is not an explicit alias, was not delivery-tested, and that `hello@cleverdates.com` is the address with a delivery test (Barker, Nov 25, 2:11 PM CT). Until Dash confirms it, the preview does not use a mailto.
+The footer has the visible line: "Made this? Want it removed or credited differently?" followed by a mailto to hello@cleverdates.com. Dash confirmed that address at 11:03 AM CT on Sat Nov 28, 2026.
 
 ## Open Graph
 
@@ -31,7 +29,7 @@ The footer has the visible line: "Made this? Want it removed or credited differe
 
 ## Sign-up
 
-The form is below the first card (and below both folds). Headline is the required line. Email field, label (48px), 48px "Get the list" button, hidden `ref` (from `?ref=`, default `direct`), and "We'll send that list once a week. You can unsubscribe at any time." `SIGNUP_ENDPOINT` in `js/config.js` is empty, so the form is disabled and says "Sign-up isn't collecting addresses on this preview." It does not POST. Research and the recommended default (Google Form, no new account) are in `/workspace/mason/small-odd-web-signup.md`. Test signup result: PENDING provider. No account or credential was created.
+The form is below the first card (and below both folds). Headline is the required line. Email field, label (48px), 48px "Get the list" button, hidden `ref` (from `?ref=`, default `direct`), and "We'll send that list once a week. You can unsubscribe at any time." Dash chose Kit Free (owner: Dash; list address: hello@cleverdates.com) and will set the account up himself. `SIGNUP_ENDPOINT` in `js/config.js` stays empty until Dash sends the form action URL and field names, so the form stays disabled and does not POST. Decision and the `?ref=test` test plan are in `/workspace/mason/small-odd-web-signup.md`. Test signup result: PENDING endpoint. No account or credential was created.
 
 A Vale alert remains on the posted hook ("fall into a trap of infinite doors"). That wording is the post and the queue hook, so it was left as written.
 
