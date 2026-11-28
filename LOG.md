@@ -29,7 +29,7 @@ The footer has the visible line: "Made this? Want it removed or credited differe
 
 ## Sign-up
 
-The form is below the first card (and below both folds). Headline is the required line. Email field (`email_address`), label (48px), 48px "Get the list" button, and a hidden `referrer` field set to the page URL plus `?ref=` (default `direct`). `SIGNUP_ENDPOINT` is https://app.kit.com/forms/10255637/subscriptions (Kit Free, owner: Dash, list address: hello@cleverdates.com). The form uses our markup and a fetch/XHR submit; thank-you copy is "Check your email to confirm." because double opt-in is on. Test signup result is recorded after the live preview test.
+The form is below the first card (and below both folds). Headline is the required line. Email field (`email_address`), label (48px), 48px "Get the list" button, and a hidden `referrer` field set to the page URL plus `?ref=` (default `direct`). `SIGNUP_ENDPOINT` is https://app.kit.com/forms/10255637/subscriptions (Kit Free, owner: Dash, list address: hello@cleverdates.com). The form uses our markup and a fetch/XHR submit; thank-you copy is "Check your email to confirm." because double opt-in is on. If Kit returns `status: "quarantined"`, the page follows the guard URL instead of showing that thank-you. Full test result is in `/workspace/mason/small-odd-web-signup.md`.
 
 A Vale alert remains on the posted hook ("fall into a trap of infinite doors"). That wording is the post and the queue hook, so it was left as written.
 

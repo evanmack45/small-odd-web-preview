@@ -80,11 +80,18 @@
       },
       body: body.toString()
     }).then(function (res) {
-      if (res.ok) {
-        showThanks();
-        return;
-      }
-      return res.text().then(function () {
+      return res.text().then(function (text) {
+        var data = null;
+        try { data = JSON.parse(text); } catch (err) { data = null; }
+        // Kit's form guard: HTTP 200 with status "quarantined" and a challenge URL.
+        if (data && data.status === "quarantined" && data.url) {
+          window.location.assign(data.url);
+          return;
+        }
+        if (res.ok) {
+          showThanks();
+          return;
+        }
         showError("That signup didn't go through. Try again in a moment.");
       });
     }).catch(function () {
