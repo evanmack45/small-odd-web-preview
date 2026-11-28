@@ -1,38 +1,37 @@
 {
-  "source": "Posted items on @smalloddweb, checked Saturday, Nov 28, 2026, 9:41 AM CT. log.md in the curation folder had no rows yet, so the live account was the record of what had actually been posted.",
-  "skipped_reply": "https://x.com/i/status/2126319693371719885 is a reply in the Clever Dates thread, not a second site.",
+  "updated": "2026-11-28T16:31:28Z",
+  "note": "Only items actually posted on @smalloddweb. Ours are omitted until there are enough third-party cards that one of ours is at most 1 of every 6 and never first.",
   "items": [
+    {
+      "slug": "crawler-zoo",
+      "title": "The Crawler Zoo",
+      "url": "https://crawlerzoo.com/",
+      "post_url": "https://x.com/i/status/2126715608280821798",
+      "posted_at": "2026-11-28T16:31:28Z",
+      "posted_at_label": "Nov 28, 2026, 10:31 AM CT",
+      "hook": "A live zoo of the bots that visit one website, each in its own enclosure. The ones that ignore robots.txt fall into a trap of infinite doors.",
+      "credit": "creator unknown",
+      "ours": false,
+      "shot": "img/crawler-zoo.webp",
+      "shot_note": "Desktop uses shots/crawler-zoo.png from the curation folder (the posted 1200×675). Phone hero is a live 390×520 capture from Nov 28, 2026; the live gate count differs from the Friday shot."
+    }
+  ],
+  "posted_but_held": [
     {
       "slug": "most-common-birthday",
       "url": "https://cleverdates.com/most-common-birthday/",
       "post_url": "https://x.com/i/status/2126319536370807097",
       "posted_at": "2026-11-27T14:17:37Z",
-      "posted_ct": "Friday, Nov 27, 2026, 8:17 AM CT",
-      "hook": "12,735 US babies are born on an average September 12, about 12% more than the 11,350 on a typical day.",
-      "credit": "ours",
       "ours": true,
-      "shot": "img/most-common-birthday.webp",
-      "shot_780": "img/most-common-birthday-780.webp",
-      "shot_note": "shots/cleverdates.png is the homepage (July 4). The post linked /most-common-birthday/, so this file is a live capture of that page, Saturday, Nov 28, 2026.",
-      "alt": "The Clever Dates most-common-birthday page, with September 12 marked number 1 of 366 under a drawing of birthday candles.",
-      "width": 1200,
-      "height": 675
+      "held_reason": "Ours, and there is only one third-party card so far. Never first; at most 1 of every 6."
     },
     {
       "slug": "totalmonthlypricing",
       "url": "https://totalmonthlypricing.com/",
       "post_url": "https://x.com/i/status/2126305328367378898",
       "posted_at": "2026-11-27T13:21:09Z",
-      "posted_ct": "Friday, Nov 27, 2026, 7:21 AM CT",
-      "hook": "Spotify Premium Individual is $12.99 a month. From age 30 to 80, at today's price, that's $7,794.",
-      "credit": "ours",
       "ours": true,
-      "shot": "img/totalmonthlypricing.webp",
-      "shot_780": "img/totalmonthlypricing-780.webp",
-      "shot_note": "No file for this site in the curation shots/ folder. This file is a live capture of the homepage, Saturday, Nov 28, 2026.",
-      "alt": "The Total Monthly Pricing homepage: an orange page of subscription tiles, including Spotify Premium Individual at $12.99 a month, and a lifetime total at the bottom.",
-      "width": 1200,
-      "height": 675
+      "held_reason": "Ours; same 1-in-6 cap. Also a reply in the Clever Dates thread is not a card."
     }
   ]
 }

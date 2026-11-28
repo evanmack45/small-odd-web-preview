@@ -9,6 +9,18 @@
   <link rel="canonical" href="https://evanmack45.github.io/small-odd-web-preview/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/site.css">
+  <!-- og:url is the planned final host. This preview stays at evanmack45.github.io/small-odd-web-preview/ (noindex, no DNS). -->
+  <meta property="og:title" content="Small Odd Web">
+  <meta property="og:description" content="Sites @smalloddweb has already posted, newest first.">
+  <meta property="og:url" content="https://cleverdates.com/small-odd-web/">
+  <meta property="og:image" content="https://evanmack45.github.io/small-odd-web-preview/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Small Odd Web">
+  <meta name="twitter:description" content="Sites @smalloddweb has already posted, newest first.">
+  <meta name="twitter:image" content="https://evanmack45.github.io/small-odd-web-preview/img/og.jpg">
 </head>
 <body>
   <a class="skip" href="#lead">Skip to sites</a>
@@ -30,42 +42,45 @@
     </header>
 
     <article class="lead" id="lead">
-      <a class="hero" href="https://cleverdates.com/most-common-birthday/">
+      <a class="hero" href="https://crawlerzoo.com/">
         <picture>
-          <source media="(min-width: 900px)" srcset="img/most-common-birthday-780.webp 780w, img/most-common-birthday.webp 1200w" sizes="100vw">
-          <img class="hero-shot" src="img/most-common-birthday-phone.webp" width="780" height="1040" alt="The Clever Dates most-common-birthday page, with September 12 marked number 1 of 366 under a drawing of birthday candles." fetchpriority="high" decoding="async">
+          <source media="(min-width: 900px)" srcset="img/crawler-zoo-780.webp 780w, img/crawler-zoo.webp 1200w" sizes="100vw">
+          <img class="hero-shot" src="img/crawler-zoo-phone.webp" width="780" height="1040" alt="The Crawler Zoo homepage on a phone, with a live gate count of visiting bots and a short list of how those bots treat robots.txt." fetchpriority="high" decoding="async">
         </picture>
       </a>
       <div class="card-body">
-        <p class="hook">12,735 US babies are born on an average September 12, about 12% more than the 11,350 on a typical day.</p>
-        <a class="go" href="https://cleverdates.com/most-common-birthday/">Open the site</a>
+        <p class="hook">A live zoo of the bots that visit one website, each in its own enclosure. The ones that ignore robots.txt fall into a trap of infinite doors.</p>
+        <a class="go" href="https://crawlerzoo.com/">Open the site</a>
         <div class="below">
-          <p class="credit">ours</p>
-          <p class="meta"><time datetime="2026-11-27T14:17:37Z">Nov 27, 2026, 8:17 AM CT</time> · <a href="https://x.com/i/status/2126319536370807097">See the post</a></p>
+          <p class="credit">creator unknown</p>
+          <p class="meta"><time datetime="2026-11-28T16:31:28Z">Nov 28, 2026, 10:31 AM CT</time> · <a href="https://x.com/i/status/2126715608280821798">See the post</a></p>
         </div>
       </div>
     </article>
 
-    <ul class="list">
-      <li>
-        <article class="card">
-          <a class="thumb" href="https://totalmonthlypricing.com/">
-            <img src="img/totalmonthlypricing-780.webp" srcset="img/totalmonthlypricing-780.webp 780w, img/totalmonthlypricing.webp 1200w" sizes="(max-width: 640px) 100vw, 720px" width="1200" height="675" alt="The Total Monthly Pricing homepage: an orange page of subscription tiles, including Spotify Premium Individual at $12.99 a month, and a lifetime total at the bottom." loading="lazy" decoding="async">
-          </a>
-          <div class="card-body">
-            <p class="hook">Spotify Premium Individual is $12.99 a month. From age 30 to 80, at today's price, that's $7,794.</p>
-            <p class="credit">ours</p>
-            <p class="meta"><time datetime="2026-11-27T13:21:09Z">Nov 27, 2026, 7:21 AM CT</time> · <a href="https://x.com/i/status/2126305328367378898">See the post</a></p>
-            <a class="go" href="https://totalmonthlypricing.com/">Open the site</a>
-          </div>
-        </article>
-      </li>
-    </ul>
+    <section class="signup" id="signup" aria-labelledby="signup-title">
+      <h2 id="signup-title">The 5 best small, odd sites, once a week.</h2>
+      <form id="signup-form" action="#" method="post">
+        <label for="signup-email">Email</label>
+        <div class="signup-row">
+          <input id="signup-email" name="email" type="email" autocomplete="email" required>
+          <input type="hidden" id="signup-ref" name="ref" value="direct">
+          <button class="go" id="signup-submit" type="submit">Get the list</button>
+        </div>
+        <p class="fine">We'll send that list once a week. You can unsubscribe at any time.</p>
+      </form>
+      <p id="signup-thanks" class="thanks" hidden>Thanks. You're on the list.</p>
+      <p id="signup-note" class="signup-note" hidden>Sign-up isn't collecting addresses on this preview.</p>
+      <iframe name="signup-sink" title="Sign-up response" hidden></iframe>
+    </section>
   </main>
 
   <footer class="foot">
+    <p class="removal">Made this? Want it removed or credited differently? TODO: contact address not confirmed.</p>
     <p>This is the GitHub Pages preview (noindex) at evanmack45.github.io/small-odd-web-preview.</p>
-    <p>The list follows the live <a href="https://x.com/smalloddweb">@smalloddweb</a> account. The curation post log had no rows when this was built. A reply in a thread is not a second card.</p>
+    <p>The list follows the live <a href="https://x.com/smalloddweb">@smalloddweb</a> account and the curation post log. A reply in a thread is not a second card. Our own sites never lead, and they only show up occasionally.</p>
   </footer>
+  <script src="js/config.js"></script>
+  <script src="js/signup.js"></script>
 </body>
 </html>
