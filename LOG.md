@@ -6,14 +6,21 @@ Mason, Saturday, Nov 28, 2026, America/Chicago. Dash order 9:36 AM CT, v2 notes 
 
 A noindex GitHub Pages preview of a curator gallery of sites @smalloddweb has already posted. Other people's sites lead. Our own sites are held until they can appear as at most one of every six cards, and never first. Host: evanmack45.github.io/small-odd-web-preview/.
 
-## Items included (1), newest first
+## Items included (0)
 
-1. The Crawler Zoo. Posted Saturday, Nov 28, 2026, 10:31 AM CT (X `created_at` 2026-11-28T16:31:28Z; the curation log row says 10:32 AM CT). https://x.com/i/status/2126715608280821798. Link out: https://crawlerzoo.com/. Hook is the posted text, which matches the queue hook. Credit: Khalil Henry, linked to the LinkedIn post named below. Shot: desktop uses `shots/crawler-zoo.png` from the curation folder; phone hero is a live 390×520 capture from later on Nov 28 (the live gate count differs from the Friday shot).
+The gallery is empty. There is no placeholder card. The lede and the meta / og / twitter descriptions are "No sites on the list."
+
+## Removed from the preview
+
+The Crawler Zoo was taken off on Saturday, Nov 28, 2026, after Dash's 12:46 PM CT order. Reason: crawlerzoo.com/labyrinth shows an unmasked slur as a bot name, which fails Shears's deep-page rule. That rule (Shears verdicts.md, "## smalloddweb curation", Dash decided 12:40 PM CT, addendum 12:44 PM CT; also in `/workspace/shears/cuts/smalloddweb-curation-2026-11-27.md`) says: before @smalloddweb features a site, crawl its linked internal pages (at least the nav, plus up to about 20 internal links) and check for slurs, hate, or explicit content. A slur, hate term, or explicit wording shown raw as a user-generated or bot-generated name is still a finding. "The site did not invent the name" is not a pass. The card, hook, credit, and crawler-zoo image files were removed from this preview. og.jpg is now a 1200×630 typographic share card (27,796 bytes) with no Crawler Zoo shot. Dash's curation files were not edited.
 
 ## Posted but not shown
 
-- Clever Dates, most common birthday, Friday, Nov 27, 2026, 8:17 AM CT, and a 8:18 AM CT reply in the same thread (not a second card). Ours. Held: never first, and one third-party card is not enough for the 1-in-6 cap.
-- Total Monthly Pricing, Friday, Nov 27, 2026, 7:21 AM CT. Ours. Held for the same cap. Dropped from the top of this preview.
+- Beauty Exhibit, painting bracket, Saturday, Nov 28, 2026, 12:43 PM CT (X `created_at` 2026-11-28T18:43:33Z). https://x.com/i/status/2126748851533201809. The post says "We made it." A 12:44 PM CT reply in the same thread (https://x.com/i/status/2126748975328018800) is not a second card; that reply is the one that links https://beautyexhibit.com/painting-bracket/?ref=x. Ours. Held: never first, and with the gallery empty there is no third-party card for the 1-in-6 cap. This was the only new @smalloddweb post since Crawler Zoo (live tweet_count 6).
+- Clever Dates, most common birthday, Friday, Nov 27, 2026, 8:17 AM CT, and a 8:18 AM CT reply in the same thread (not a second card). Ours. Held for the same cap.
+- Total Monthly Pricing, Friday, Nov 27, 2026, 7:21 AM CT. Ours. Held for the same cap.
+
+No other posted third-party item was available as a deep-page-clean replacement. queue.md and posts-ready.md items stay skipped until they are actually posted.
 
 ## Skipped, and why
 
