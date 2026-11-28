@@ -59,23 +59,25 @@ The form is below the cards (and below both folds). Headline is "Five small, odd
 
 Preview URL: https://evanmack45.github.io/small-odd-web-preview/
 Repo: https://github.com/evanmack45/small-odd-web-preview
-Empty-gallery commit: e2db90096fadce92e488b95b0cae8761d052af56 (this log is a follow-up commit on main).
-Pages: main, path /, no CNAME. Build was `built e2db900`. Live index.html is byte-identical to the repo. The Crawler Zoo card is gone. img/crawler-zoo.webp returns 404. No form submissions were made from the box on this pass.
+Refill commit: db4add6962cd056396f88d09e8812f28bae7df51 (this log is a follow-up commit on main).
+Pages: main, path /, no CNAME. Build was `built db4add6`. Live index.html is byte-identical to the repo. Seven PASS cards are on the page. UFO OPTIX is not. Crawler Zoo is not; img/crawler-zoo.webp returns 404. No form submissions were made from the box on this pass. All seven site URLs, @stevelacey, and @smalloddweb returned HTTP 200.
 
 Shears QUALITY-BAR v1.3.1 letter-word method (the evaluate in `/workspace/shears/gate-1128-sow2.js`).
-- 390: fold prose 35 (h1 3 + lede 5 + signup h2 7 + robot line 7 + weekly line 13). tapsFail 0. Signup top 207.2 (in the fold on this empty page). Footer top 956.3, below the 844 fold.
-- 1280: fold prose 35 (same bits). tapsFail 0. Signup top 282.1. Footer top 928.2, below the 800 fold.
-No hero (no card). Lede is "No sites on the list." JSON: `/workspace/mason/scan-pass-qa/sow-preview-empty-e2db900/shears-v1.3.1.json`.
+- 390: fold prose 16 (h1 3 + lede 4 + Enfilade hook 7 + credit 2). Hero 0.616114 (390×520). tapsFail 0. Signup top 3141.7, below the 844 fold.
+- 1280: fold prose 16 (same bits). Hero 0.6. tapsFail 0. Signup top 3419.6, below the 800 fold.
+Lede is "Seven sites, newest first." JSON: `/workspace/mason/scan-pass-qa/sow-preview-refill-db4add6/shears-v1.3.1.json`.
 
 Official measure.js on the live URL (secondary):
-- 390: total 98, fold 47, screens 1.5, words/screen 65
-- 1280: total 98, fold 47, screens 1.5, words/screen 65
-JSON: `/workspace/mason/scan-pass-qa/sow-preview-empty-e2db900/official-measure-live.json`.
+- 390: total 175, fold 27, screens 4.4, words/screen 40
+- 1280: total 175, fold 27, screens 4.9, words/screen 36
+JSON: `/workspace/mason/scan-pass-qa/sow-preview-refill-db4add6/official-measure-live.json`.
 
-Looked-at fold shots (390×844 and 1280×800):
-- /workspace/mason/scan-pass-shots/order-sow/empty-390.png
-- /workspace/mason/scan-pass-shots/order-sow/empty-1280.png
+Looked-at fold and full shots (390×844 and 1280×800):
+- /workspace/mason/scan-pass-shots/order-sow/refill-390.png
+- /workspace/mason/scan-pass-shots/order-sow/refill-1280.png
+- /workspace/mason/scan-pass-shots/order-sow/refill-390-full.png
+- /workspace/mason/scan-pass-shots/order-sow/refill-1280-full.png
 
-visual-qa-gate: PASS (no P0). Out: /workspace/mason/scan-pass-qa/sow-preview-empty-e2db900-gate/. URL was passed as a positional argument. Lighthouse mobile: performance 100, accessibility 100, best-practices 100, SEO 63 (the noindex). LCP 0.8s, CLS 0.051, TBT 10ms, 58 KiB.
+visual-qa-gate: PASS (no P0). Out: /workspace/mason/scan-pass-qa/sow-preview-refill-db4add6-gate/. URL was passed as a positional argument. Lighthouse mobile: performance 100, accessibility 100, best-practices 100, SEO 66 (the noindex). LCP 1.2s, CLS 0, TBT 0ms, 246 KiB.
 
-The I'm-not-a-robot line and redirect-to-guard behavior are unchanged. Go-live remains gated on a Shears PASS plus 6 or more curated cards.
+The I'm-not-a-robot line and redirect-to-guard behavior are unchanged. Dash's and Shears's files were not edited. Nobody was messaged.
