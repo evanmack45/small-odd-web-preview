@@ -37,4 +37,28 @@ A Vale alert remains on the posted hook ("fall into a trap of infinite doors"). 
 
 ## Live verify
 
-(filled after Pages is up)
+Preview URL: https://evanmack45.github.io/small-odd-web-preview/
+Repo: https://github.com/evanmack45/small-odd-web-preview
+Content commit: 3c7023bddaa591a5fb772b956de4df3accaec2e7 (this log is a follow-up commit on main).
+Pages: main, path /, no CNAME, https enforced. Build was `built 3c7023b`. Live index.html is byte-identical to the repo. CSS, JS, hero image, og.jpg, and robots.txt all 200. Meta: noindex, nofollow.
+
+Official measure.js on the live URL (Sat 11/28/2026, America/Chicago):
+- 390: total 147, fold 47, screens 1.9, words/screen 77
+- 1280: total 147, fold 47, screens 1.8, words/screen 82
+
+Shears sweep on the live URL:
+- fold prose 37 / 37 (cap 40) at 390 and 1280
+- official-style fold words 44 / 44
+- hero 0.616114 (390×520)
+- tapsFail 0, overflow 0, logo=svg-lockup
+
+Open Graph unfurl: og:title "Small Odd Web"; og:description "Sites @smalloddweb has already posted, newest first."; og:url https://cleverdates.com/small-odd-web/; og:image https://evanmack45.github.io/small-odd-web-preview/img/og.jpg returns 200, image/jpeg, 1200×630, 114,521 bytes; twitter:card summary_large_image.
+
+Link-outs, all 200 after redirects: https://crawlerzoo.com/, https://x.com/smalloddweb, https://x.com/i/status/2126715608280821798. No dead links.
+
+visual-qa-gate: PASS (no P0, no P2). Out: /workspace/mason/scan-pass-qa/sow-preview-v2/. Lighthouse mobile: performance 100, accessibility 100, best-practices 100, SEO 66 (the noindex). LCP 1.4s, CLS 0, TBT 20ms, 107 KiB.
+
+Looked-at fold shots:
+- /workspace/mason/scan-pass-shots/order-sow/v2-live-390.png and v2-live-1280.png
+- gate phone and desktop fold + scroll shots in the out folder
+Phone hero is unclipped except "LEADERBO!" on the live Crawler Zoo nav, which is how that site wraps at 390. Desktop 1280×800 shows the full posted 16:9 shot, hook, and button; credit and the sign-up form sit below that fold (credit appears in the gate's taller 1440×900 desktop fold). The sign-up button is visibly disabled.
