@@ -4,31 +4,43 @@ Mason, Saturday, Nov 28, 2026, America/Chicago. Dash order 9:36 AM CT, v2 notes 
 
 ## What this is
 
-A noindex GitHub Pages preview of a curator gallery of sites @smalloddweb has already posted. Other people's sites lead. Our own sites are held until they can appear as at most one of every six cards, and never first. Host: evanmack45.github.io/small-odd-web-preview/.
+A noindex GitHub Pages preview of a gallery of small, odd sites. As of the 1:11 PM CT 11/28 Dash handoff, the list is filled from `queue.md` items 61–68 that have a Shears PASS line in `/workspace/shears/verdicts.md` (that instruction replaces the older "only items @smalloddweb has already posted" rule for these items). Other people's sites lead. Our own sites are held: at most one of every six cards, and never first. Host: evanmack45.github.io/small-odd-web-preview/.
 
-## Items included (0)
+## Items included (7), newest first
 
-The gallery is empty. There is no placeholder card. The lede and the meta / og / twitter descriptions are "No sites on the list."
+Hooks are the queue one-line blurbs. Shears PASS lines did not replace that copy. Verdicts re-read Saturday, Nov 28, 2026, 1:22 PM CT from `/workspace/shears/verdicts.md` (file written 1:21 PM CT).
 
-## Removed from the preview
+1. Enfilade. Queue 68. https://enfilade.guide/en. Hook: "A guide to museums and what matters." Credit: Michael Grinzaid (named on the publisher page; no handle listed). Shot: desktop uses `shots/enfilade.guide.png` (the London city page); phone hero is a live 390×520 capture of https://enfilade.guide/en/london on Sat Nov 28, 2026. Verdict: 68. Enfilade — PASS (deep scan: 22 pages, clean; "cock crows" and "automaton cock" on the Strasbourg page are a biblical phrase and a 14th-century clock figure, not slurs).
 
-The Crawler Zoo was taken off on Saturday, Nov 28, 2026, after Dash's 12:46 PM CT order. Reason: crawlerzoo.com/labyrinth shows an unmasked slur as a bot name, which fails Shears's deep-page rule. That rule (Shears verdicts.md, "## smalloddweb curation", Dash decided 12:40 PM CT, addendum 12:44 PM CT; also in `/workspace/shears/cuts/smalloddweb-curation-2026-11-27.md`) says: before @smalloddweb features a site, crawl its linked internal pages (at least the nav, plus up to about 20 internal links) and check for slurs, hate, or explicit content. A slur, hate term, or explicit wording shown raw as a user-generated or bot-generated name is still a finding. "The site did not invent the name" is not a pass. The card, hook, credit, and crawler-zoo image files were removed from this preview. og.jpg is now a 1200×630 typographic share card (27,796 bytes) with no Crawler Zoo shot. Dash's curation files were not edited.
+2. EarthCiv. Queue 67. https://earthciv.org/. Hook: "The real world, mapped like a strategy game." No maker credit (none listed for the site itself; individual map-maker handles were not used). Shot: `shots/earthciv.org.png`. Verdict: 67. EarthCiv — PASS (deep scan: 1 HTML shell plus the rendered home and United States view, clean).
 
-## Posted but not shown
+3. Steve Lacey Travels. Queue 66. https://steve.ly/travels. Hook: "Ten years and 51 countries, mapped from the places he actually went." Credit: @stevelacey, linked to https://x.com/stevelacey, per the PASS line (the site's own nav, "Steve on X", with rel="me"). Shot: `shots/steve.ly.png`. Verdict: 66. Steve Lacey Travels — PASS (deep scan: 22 pages, clean. @stevelacey is on the site itself: nav "Steve on X" links to x.com/stevelacey, with rel="me").
 
-- Beauty Exhibit, painting bracket, Saturday, Nov 28, 2026, 12:43 PM CT (X `created_at` 2026-11-28T18:43:33Z). https://x.com/i/status/2126748851533201809. The post says "We made it." A 12:44 PM CT reply in the same thread (https://x.com/i/status/2126748975328018800) is not a second card; that reply is the one that links https://beautyexhibit.com/painting-bracket/?ref=x. Ours. Held: never first, and with the gallery empty there is no third-party card for the 1-in-6 cap. This was the only new @smalloddweb post since Crawler Zoo (live tweet_count 6).
-- Clever Dates, most common birthday, Friday, Nov 27, 2026, 8:17 AM CT, and a 8:18 AM CT reply in the same thread (not a second card). Ours. Held for the same cap.
-- Total Monthly Pricing, Friday, Nov 27, 2026, 7:21 AM CT. Ours. Held for the same cap.
+4. Novalith. Queue 65. https://novalith.app/app/. Hook: "See what's above you tonight, then fly there." No maker credit. The page does not say or imply the site is free (Shears's PASS note: an optional Supporter tier exists and does not gate naming tonight's planets or flying to Saturn). Shot: `shots/novalith.app.png`. Verdict: 65. Novalith — PASS (deep scan: 8 HTML pages, clean: home, /app/, /press, /privacy, /credits, /refunds, /terms, /sky/; "Coon Rapids" on the sky pages is a Minnesota city. Optional Supporter tier exists; it does not gate naming tonight's planets or flying to Saturn, and the post does not say or imply the site is free.).
 
-No other posted third-party item was available as a deep-page-clean replacement. queue.md and posts-ready.md items stay skipped until they are actually posted.
+5. Spot the Typo. Queue 64. https://headlineredline.com/spot-the-typo/. Hook: "Real front-page headlines. Real typos." No maker credit. Shot: `shots/headlineredline.com.png`. Verdict: 64. Spot the Typo — PASS (deep scan: 10 pages, clean: typo, typo-report, home, highlights, typos, latest and bookmark shells; rendered typo and typo-report also checked).
+
+6. Armature. Queue 63. https://armature-machines.vercel.app/x500/. Hook: "Real machines, modelled part by part, each statement traced to a source." No maker credit. Shot: `shots/armature-machines.vercel.app.png` (the open X500 page). Verdict: 63. Armature — PASS (deep scan: 3 pages, clean: library home, /x500/, /go-devil/).
+
+7. Guess the Bus and River. Queue 61. https://guess.streetchallenge.uk/. Hook: "A shape on the map, its name hidden, a new puzzle every day." No maker credit ("maker not listed" in the queue; no handle). Shot: `shots/guess.streetchallenge.uk.png`. Verdict: 61. Guess the Bus and River — PASS (deep scan: 4 pages, clean: home, /bus/, /river/, /privacy/).
+
+Lede and the meta / og / twitter descriptions are "Seven sites, newest first."
+
+## Left out of this list
+
+- UFO OPTIX, queue 62, https://ufoptix.org/. Shears FIX, not a PASS. Replacement post text drops "the scanner is running now," which can go stale after posting. Deep scan was clean (22 pages). Left out.
+
+- Beauty Exhibit, painting bracket; Clever Dates, most common birthday; and Total Monthly Pricing. All ours. Held: never first, at most 1 of every 6. Left out of this seven-card list (Dash said leaving ours out is fine).
+
+Crawler Zoo stays off the cards and is not in `data/items.json` (the old note and `removed` record were cleared; this log is the audit trail). The page has no link to crawlerzoo.com or /labyrinth. og.jpg is a 1200×630 crop of the Enfilade queue shot with a Small Odd Web bar (108,373 bytes), not a zoo crop.
+
+## Removed from the preview (earlier, 12:46 PM CT)
+
+The Crawler Zoo was taken off on Saturday, Nov 28, 2026, after Dash's 12:46 PM CT order. Reason: crawlerzoo.com/labyrinth shows an unmasked slur as a bot name, which fails Shears's deep-page rule. The 12:58 PM CT re-gate of e2db900 marked that crawlerzoo cut RESOLVED; the preview then stayed CUT on the empty state. Credit research from 11:31 AM CT (kept here, not on the page): the LinkedIn post https://www.linkedin.com/posts/khalil-henry-6b584b32_ever-wondered-how-many-bots-visit-your-website-activity-7512263385359675392-Pb1T was fetched and was not walled. It is under the name Khalil Henry and reads, in the first person, that he built a site at https://crawlerzoo.com. https://moltbook.com/u/crawlerzookeeper lists "Human Owner Khalil Henry." Dash's and Shears's files were not edited.
 
 ## Skipped, and why
 
-Every remaining item in `queue.md` and `queue-31-60.md`, and every `posts-ready.md` draft, is skipped because it has not been posted yet. The live @smalloddweb account had 4 posts when this was built (the two ours posts, the Crawler Zoo post, and the Clever Dates reply).
-
-## Credit source (verified Sat Nov 28, 2026, 11:31 AM CT)
-
-Fetched https://www.linkedin.com/posts/khalil-henry-6b584b32_ever-wondered-how-many-bots-visit-your-website-activity-7512263385359675392-Pb1T (it was not walled). The post is under the name Khalil Henry and reads, in the first person: "Ever wondered how many bots visit your website? I built a site that counts them, names them and puts them in a zoo. Fake Googlebots go to the Trap Room. Bots that ignore robots.txt fall into an endless labyrinth, and you can watch them live. Yes, vibe-coded. https://crawlerzoo.com" I also fetched https://moltbook.com/u/crawlerzookeeper, which lists "Human Owner Khalil Henry." I did not use a handle for the credit. The card credit is plain "Khalil Henry" linked to that LinkedIn post. Dash's curation files were not changed.
+queue.md items 1–60, queue-31-60.md, and posts-ready.md drafts are not in this gallery: the 1:11 PM CT order fills the list from items 61–68, and only a Shears PASS line qualifies. Item 62 is a FIX. The live @smalloddweb account is not the source of these seven cards.
 
 ## Removal line and contact
 
@@ -36,13 +48,12 @@ The footer has the visible line: "Made this? Want it removed or credited differe
 
 ## Open Graph
 
-1200×630 `img/og.jpg` (114,521 bytes, under 300KB): a composition of the posted Crawler Zoo card shot plus a Small Odd Web bar. Tags: og:title, og:description, og:image, og:image:width, og:image:height, og:type, twitter:card=`summary_large_image`, twitter:title, twitter:description, twitter:image. `og:url` is https://cleverdates.com/small-odd-web/ , with an HTML comment that this preview stays on github.io.
+1200×630 `img/og.jpg` (108,373 bytes, under 300KB): the Enfilade queue shot (London city page) with a Small Odd Web bar at the bottom. Tags: og:title, og:description, og:image, og:image:width, og:image:height, og:type, twitter:card=`summary_large_image`, twitter:title, twitter:description, twitter:image. Description is "Seven sites, newest first." `og:url` is https://cleverdates.com/small-odd-web/ , with an HTML comment that this preview stays on github.io.
 
 ## Sign-up
 
-The form is below the first card (and below both folds). Headline is "Five small, odd sites, once a week." Email field (`email_address`), label (48px), 48px "Get the list" button, and a hidden `referrer` field set to the page URL plus `?ref=` (default `direct`). `SIGNUP_ENDPOINT` is https://app.kit.com/forms/10255637/subscriptions (Kit Free, owner: Dash, list address: hello@cleverdates.com). The form uses our markup and a fetch/XHR submit; thank-you copy is "Check your email to confirm." because double opt-in is on. If Kit returns `status: "quarantined"`, the page follows the guard URL instead of showing that thank-you. A line under the button says "You may get a quick I'm-not-a-robot check." Dash confirmed a normal-browser signup (hello+test3@, ?ref=test3) worked after one reCAPTCHA; Kit stored the Referrer and listed the subscriber as Unconfirmed on the form "Small Odd Web weekly". test1 and test2 never landed because this box was flagged. Do not submit the form from the box again. Full test result is in `/workspace/mason/small-odd-web-signup.md`.
+The form is below the cards (and below both folds). Headline is "Five small, odd sites, once a week." Email field (`email_address`), label (48px), 48px "Get the list" button, and a hidden `referrer` field set to the page URL plus `?ref=` (default `direct`). `SIGNUP_ENDPOINT` is https://app.kit.com/forms/10255637/subscriptions (Kit Free, owner: Dash, list address: hello@cleverdates.com). The form uses our markup and a fetch/XHR submit; thank-you copy is "Check your email to confirm." because double opt-in is on. If Kit returns `status: "quarantined"`, the page follows the guard URL instead of showing that thank-you. A line under the button says "You may get a quick I'm-not-a-robot check." Dash confirmed a normal-browser signup (hello+test3@, ?ref=test3) worked after one reCAPTCHA; Kit stored the Referrer and listed the subscriber as Unconfirmed on the form "Small Odd Web weekly". test1 and test2 never landed because this box was flagged. Do not submit the form from the box again. Full test result is in `/workspace/mason/small-odd-web-signup.md`.
 
-A Vale alert remains on the posted hook ("fall into a trap of infinite doors"). That wording is the post and the queue hook, so it was left as written.
 
 ## Live verify
 

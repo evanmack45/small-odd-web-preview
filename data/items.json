@@ -1,17 +1,96 @@
 {
-  "updated": "2026-11-28T18:46:00Z",
-  "note": "Only items actually posted on @smalloddweb go in items. Ours are held until they can appear as at most 1 of every 6 cards, and never first. Crawler Zoo was removed on Sat Nov 28, 2026 after Dash applied Shears's deep-page rule (unmasked slur as a bot name on crawlerzoo.com/labyrinth).",
-  "items": [],
-  "removed": [
+  "updated": "2026-11-28T19:22:00Z",
+  "note": "Seven sites from queue.md items 61-68 with a Shears PASS in verdicts.md, newest first. Item 62 (UFO OPTIX) is a FIX and is omitted. Ours stay held: never first, at most 1 of every 6. Hooks are the queue one-line blurbs, which the PASS lines left unchanged.",
+  "items": [
     {
-      "slug": "crawler-zoo",
-      "title": "The Crawler Zoo",
-      "url": "https://crawlerzoo.com/",
-      "post_url": "https://x.com/i/status/2126715608280821798",
-      "posted_at": "2026-11-28T16:31:28Z",
+      "slug": "enfilade",
+      "title": "Enfilade",
+      "queue": 68,
+      "url": "https://enfilade.guide/en",
+      "hook": "A guide to museums and what matters.",
+      "credit": "Michael Grinzaid",
+      "credit_source": "Named on the publisher page as responsible for the catalogue. No handle listed.",
       "ours": false,
-      "removed_at": "2026-11-28T18:46:00Z",
-      "removed_reason": "Dash order 12:46 PM CT 11/28: crawlerzoo.com/labyrinth shows an unmasked slur as a bot name, which fails Shears's deep-page rule. Scan linked internal pages (nav plus up to about 20) for slurs, hate, or explicit content. A raw user-generated or bot-generated name still counts; 'the site did not invent the name' is not a pass."
+      "shot": "img/enfilade.webp",
+      "shot_note": "Desktop uses shots/enfilade.guide.png from the curation folder (1280x720, the London city page). Phone hero is a live 390x520 capture of https://enfilade.guide/en/london on Sat Nov 28, 2026.",
+      "verdict": "68. Enfilade \u2014 PASS (deep scan: 22 pages, clean; \"cock crows\" and \"automaton cock\" on the Strasbourg page are a biblical phrase and a 14th-century clock figure, not slurs)"
+    },
+    {
+      "slug": "earthciv",
+      "title": "EarthCiv",
+      "queue": 67,
+      "url": "https://earthciv.org/",
+      "hook": "The real world, mapped like a strategy game.",
+      "credit": null,
+      "ours": false,
+      "shot": "img/earthciv.webp",
+      "verdict": "67. EarthCiv \u2014 PASS (deep scan: 1 HTML shell plus the rendered home and United States view, clean)"
+    },
+    {
+      "slug": "steve-ly-travels",
+      "title": "Steve Lacey Travels",
+      "queue": 66,
+      "url": "https://steve.ly/travels",
+      "hook": "Ten years and 51 countries, mapped from the places he actually went.",
+      "credit": "@stevelacey",
+      "credit_source": "https://x.com/stevelacey",
+      "credit_note": "PASS line: @stevelacey is on the site itself: nav \"Steve on X\" links to x.com/stevelacey, with rel=\"me\". The site also names Steve Lacey.",
+      "ours": false,
+      "shot": "img/steve-ly.webp",
+      "verdict": "66. Steve Lacey Travels \u2014 PASS (deep scan: 22 pages, clean. @stevelacey is on the site itself: nav \"Steve on X\" links to x.com/stevelacey, with rel=\"me\")"
+    },
+    {
+      "slug": "novalith",
+      "title": "Novalith",
+      "queue": 65,
+      "url": "https://novalith.app/app/",
+      "hook": "See what's above you tonight, then fly there.",
+      "credit": null,
+      "ours": false,
+      "shot": "img/novalith.webp",
+      "verdict": "65. Novalith \u2014 PASS (deep scan: 8 HTML pages, clean: home, /app/, /press, /privacy, /credits, /refunds, /terms, /sky/; \"Coon Rapids\" on the sky pages is a Minnesota city. Optional Supporter tier exists; it does not gate naming tonight's planets or flying to Saturn, and the post does not say or imply the site is free.)"
+    },
+    {
+      "slug": "spot-the-typo",
+      "title": "Spot the Typo",
+      "queue": 64,
+      "url": "https://headlineredline.com/spot-the-typo/",
+      "hook": "Real front-page headlines. Real typos.",
+      "credit": null,
+      "ours": false,
+      "shot": "img/spot-the-typo.webp",
+      "verdict": "64. Spot the Typo \u2014 PASS (deep scan: 10 pages, clean: typo, typo-report, home, highlights, typos, latest and bookmark shells; rendered typo and typo-report also checked)"
+    },
+    {
+      "slug": "armature",
+      "title": "Armature",
+      "queue": 63,
+      "url": "https://armature-machines.vercel.app/x500/",
+      "hook": "Real machines, modelled part by part, each statement traced to a source.",
+      "credit": null,
+      "ours": false,
+      "shot": "img/armature.webp",
+      "verdict": "63. Armature \u2014 PASS (deep scan: 3 pages, clean: library home, /x500/, /go-devil/)"
+    },
+    {
+      "slug": "guess-bus-and-river",
+      "title": "Guess the Bus and River",
+      "queue": 61,
+      "url": "https://guess.streetchallenge.uk/",
+      "hook": "A shape on the map, its name hidden, a new puzzle every day.",
+      "credit": null,
+      "ours": false,
+      "shot": "img/guess-bus.webp",
+      "verdict": "61. Guess the Bus and River \u2014 PASS (deep scan: 4 pages, clean: home, /bus/, /river/, /privacy/)"
+    }
+  ],
+  "omitted": [
+    {
+      "slug": "ufoptix",
+      "title": "UFO OPTIX",
+      "queue": 62,
+      "url": "https://ufoptix.org/",
+      "reason": "Shears FIX, not a PASS. Replacement post text drops \"the scanner is running now,\" which can go stale after posting. Left out of this gallery."
     }
   ],
   "posted_but_held": [
@@ -20,10 +99,8 @@
       "url": "https://beautyexhibit.com/painting-bracket/",
       "post_url": "https://x.com/i/status/2126748851533201809",
       "posted_at": "2026-11-28T18:43:33Z",
-      "posted_at_label": "Nov 28, 2026, 12:43 PM CT",
       "ours": true,
-      "held_reason": "Ours ('We made it.' in the post). A 12:44 PM CT reply in the same thread is not a second card. Held: never first, and with the gallery empty there is no third-party card for the 1-in-6 cap.",
-      "reply_url": "https://x.com/i/status/2126748975328018800"
+      "held_reason": "Ours ('We made it.' in the post). Held: never first. Left out of this seven-card list (leaving ours out is allowed)."
     },
     {
       "slug": "most-common-birthday",
@@ -31,7 +108,7 @@
       "post_url": "https://x.com/i/status/2126319536370807097",
       "posted_at": "2026-11-27T14:17:37Z",
       "ours": true,
-      "held_reason": "Ours. Never first; at most 1 of every 6."
+      "held_reason": "Ours. Never first; at most 1 of every 6. Left out of this list."
     },
     {
       "slug": "totalmonthlypricing",
@@ -39,7 +116,7 @@
       "post_url": "https://x.com/i/status/2126305328367378898",
       "posted_at": "2026-11-27T13:21:09Z",
       "ours": true,
-      "held_reason": "Ours; same 1-in-6 cap. Also a reply in the Clever Dates thread is not a card."
+      "held_reason": "Ours; same 1-in-6 cap. Left out of this list."
     }
   ]
 }
