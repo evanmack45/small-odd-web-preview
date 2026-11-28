@@ -41,24 +41,28 @@ A Vale alert remains on the posted hook ("fall into a trap of infinite doors"). 
 
 Preview URL: https://evanmack45.github.io/small-odd-web-preview/
 Repo: https://github.com/evanmack45/small-odd-web-preview
-Notice-line commit: ea58cba7919a299b480679875a0ebca438c06e5c (this log is a follow-up commit on main).
-Pages: main, path /, no CNAME. Build was `built ea58cba`. Live index.html is byte-identical to the repo. No form submissions were made from the box on this pass.
+Recut commit: 72f136120f545a5b3f6ec3fb0224bece5361b0ab (Shears CUT of ea58cba). This log is a follow-up commit on main.
+Pages: main, path /, no CNAME. Build was `built 72f1361`. Live index.html is byte-identical to the repo. No form submissions were made from the box on this pass.
 
-Official measure.js on the live URL (Sat 11/28/2026, America/Chicago):
-- 390: total 143, fold 47, screens 1.9, words/screen 75
-- 1280: total 143, fold 47, screens 1.8, words/screen 79
+Shears QUALITY-BAR v1.3.1 letter-word method (the evaluate in `/workspace/shears/gate-1128-sow2.js`, regex `[A-Za-z][A-Za-z'’-]*` on in-fold h1–h6, p, figcaption). Runner wrote mason paths only and did not overwrite Shears's cut shots.
+- 390: fold prose 35 (h1 3 + lede 4 + hook 28). Hero 0.616114. tapsFail 0. Signup top 990.2, below the 844 fold.
+- 1280: fold prose 35 (same three bits). Hero 0.6. tapsFail 0. Signup top 956.8, below the 800 fold.
+The hook is unchanged. The lede is "Already posted, newest first." (4 letter-words). "Newest first." was not needed. JSON: `/workspace/mason/scan-pass-qa/sow-preview-cut-ea58cba/shears-v1.3.1.json`.
 
-Shears sweep on the live URL:
-- fold prose 37 / 37 (cap 40) at 390 and 1280
-- official-style fold words 44 / 44
-- hero 0.616114 (390×520)
-- tapsFail 0, overflow 0, logo=svg-lockup
+Official measure.js on the live URL (secondary, not the CUT bar):
+- 390: total 138, fold 44, screens 1.9, words/screen 73
+- 1280: total 138, fold 44, screens 1.8, words/screen 77
+JSON: `/workspace/mason/scan-pass-qa/sow-preview-cut-ea58cba/official-measure-live.json`.
 
-visual-qa-gate: PASS (no P0). Out: /workspace/mason/scan-pass-qa/sow-preview-notice/. Lighthouse mobile: performance 100, accessibility 100, best-practices 100, SEO 66 (the noindex). LCP 1.4s, CLS 0, TBT 30ms, 107 KiB.
+Looked-at fold shots (390×844 and 1280×800):
+- /workspace/mason/scan-pass-shots/order-sow/cut-390.png
+- /workspace/mason/scan-pass-shots/order-sow/cut-1280.png
+Form-area shots (no submit):
+- /workspace/mason/scan-pass-shots/order-sow/cut-390-form.png
+- /workspace/mason/scan-pass-shots/order-sow/cut-1280-form.png
 
-Looked-at form-area shots:
-- /workspace/mason/scan-pass-shots/order-sow/v2d-form-390.png
-- /workspace/mason/scan-pass-shots/order-sow/v2d-form-1280.png
-- gate phone and desktop scroll100 shots in the out folder
+visual-qa-gate: PASS (no P0). Out: /workspace/mason/scan-pass-qa/sow-preview-cut-ea58cba-gate/. First invocation used `--url` as a flag, which gate.mjs treated as a local file; that run is discarded. The retry used the live URL as a positional argument and passed. Lighthouse mobile: performance 100, accessibility 100, best-practices 100, SEO 66 (the noindex). LCP 1.1s, CLS 0, TBT 0ms, 107 KiB.
 
-The new line sits under the button: "You may get a quick I'm-not-a-robot check." The form stays enabled, and the redirect-to-guard behavior is unchanged. Go-live remains gated on a Shears PASS plus 6 or more curated cards.
+Link-outs all returned 200: https://crawlerzoo.com/, https://x.com/smalloddweb, https://x.com/i/status/2126715608280821798, and the Khalil Henry LinkedIn credit post.
+
+The I'm-not-a-robot line and redirect-to-guard behavior are unchanged. Go-live remains gated on a Shears PASS plus 6 or more curated cards.
