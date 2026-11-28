@@ -8,7 +8,7 @@ A noindex GitHub Pages preview of a curator gallery of sites @smalloddweb has al
 
 ## Items included (1), newest first
 
-1. The Crawler Zoo. Posted Saturday, Nov 28, 2026, 10:31 AM CT (X `created_at` 2026-11-28T16:31:28Z; the curation log row says 10:32 AM CT). https://x.com/i/status/2126715608280821798. Link out: https://crawlerzoo.com/. Hook is the posted text, which matches the queue hook. Credit: creator unknown (the queue lists Creator and X handle as unknown; the page is signed only as "the keepers," which is not a name). Shot: desktop uses `shots/crawler-zoo.png` from the curation folder; phone hero is a live 390×520 capture from later on Nov 28 (the live gate count differs from the Friday shot).
+1. The Crawler Zoo. Posted Saturday, Nov 28, 2026, 10:31 AM CT (X `created_at` 2026-11-28T16:31:28Z; the curation log row says 10:32 AM CT). https://x.com/i/status/2126715608280821798. Link out: https://crawlerzoo.com/. Hook is the posted text, which matches the queue hook. Credit: Khalil Henry, linked to the LinkedIn post named below. Shot: desktop uses `shots/crawler-zoo.png` from the curation folder; phone hero is a live 390×520 capture from later on Nov 28 (the live gate count differs from the Friday shot).
 
 ## Posted but not shown
 
@@ -18,6 +18,10 @@ A noindex GitHub Pages preview of a curator gallery of sites @smalloddweb has al
 ## Skipped, and why
 
 Every remaining item in `queue.md` and `queue-31-60.md`, and every `posts-ready.md` draft, is skipped because it has not been posted yet. The live @smalloddweb account had 4 posts when this was built (the two ours posts, the Crawler Zoo post, and the Clever Dates reply).
+
+## Credit source (verified Sat Nov 28, 2026, 11:31 AM CT)
+
+Fetched https://www.linkedin.com/posts/khalil-henry-6b584b32_ever-wondered-how-many-bots-visit-your-website-activity-7512263385359675392-Pb1T (it was not walled). The post is under the name Khalil Henry and reads, in the first person: "Ever wondered how many bots visit your website? I built a site that counts them, names them and puts them in a zoo. Fake Googlebots go to the Trap Room. Bots that ignore robots.txt fall into an endless labyrinth, and you can watch them live. Yes, vibe-coded. https://crawlerzoo.com" I also fetched https://moltbook.com/u/crawlerzookeeper, which lists "Human Owner Khalil Henry." I did not use a handle for the credit. The card credit is plain "Khalil Henry" linked to that LinkedIn post. Dash's curation files were not changed.
 
 ## Removal line and contact
 
@@ -29,7 +33,7 @@ The footer has the visible line: "Made this? Want it removed or credited differe
 
 ## Sign-up
 
-The form is below the first card (and below both folds). Headline is the required line. Email field (`email_address`), label (48px), 48px "Get the list" button, and a hidden `referrer` field set to the page URL plus `?ref=` (default `direct`). `SIGNUP_ENDPOINT` is https://app.kit.com/forms/10255637/subscriptions (Kit Free, owner: Dash, list address: hello@cleverdates.com). The form uses our markup and a fetch/XHR submit; thank-you copy is "Check your email to confirm." because double opt-in is on. If Kit returns `status: "quarantined"`, the page follows the guard URL instead of showing that thank-you. A line under the button says "You may get a quick I'm-not-a-robot check." Dash confirmed a normal-browser signup (hello+test3@, ?ref=test3) worked after one reCAPTCHA; Kit stored the Referrer and listed the subscriber as Unconfirmed on the form "Small Odd Web weekly". test1 and test2 never landed because this box was flagged. Do not submit the form from the box again. Full test result is in `/workspace/mason/small-odd-web-signup.md`.
+The form is below the first card (and below both folds). Headline is "Five small, odd sites, once a week." Email field (`email_address`), label (48px), 48px "Get the list" button, and a hidden `referrer` field set to the page URL plus `?ref=` (default `direct`). `SIGNUP_ENDPOINT` is https://app.kit.com/forms/10255637/subscriptions (Kit Free, owner: Dash, list address: hello@cleverdates.com). The form uses our markup and a fetch/XHR submit; thank-you copy is "Check your email to confirm." because double opt-in is on. If Kit returns `status: "quarantined"`, the page follows the guard URL instead of showing that thank-you. A line under the button says "You may get a quick I'm-not-a-robot check." Dash confirmed a normal-browser signup (hello+test3@, ?ref=test3) worked after one reCAPTCHA; Kit stored the Referrer and listed the subscriber as Unconfirmed on the form "Small Odd Web weekly". test1 and test2 never landed because this box was flagged. Do not submit the form from the box again. Full test result is in `/workspace/mason/small-odd-web-signup.md`.
 
 A Vale alert remains on the posted hook ("fall into a trap of infinite doors"). That wording is the post and the queue hook, so it was left as written.
 

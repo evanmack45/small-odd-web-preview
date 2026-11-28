@@ -10,10 +10,12 @@
       "posted_at": "2026-11-28T16:31:28Z",
       "posted_at_label": "Nov 28, 2026, 10:31 AM CT",
       "hook": "A live zoo of the bots that visit one website, each in its own enclosure. The ones that ignore robots.txt fall into a trap of infinite doors.",
-      "credit": "creator unknown",
+      "credit": "Khalil Henry",
       "ours": false,
       "shot": "img/crawler-zoo.webp",
-      "shot_note": "Desktop uses shots/crawler-zoo.png from the curation folder (the posted 1200×675). Phone hero is a live 390×520 capture from Nov 28, 2026; the live gate count differs from the Friday shot."
+      "shot_note": "Desktop uses shots/crawler-zoo.png from the curation folder (the posted 1200\u00d7675). Phone hero is a live 390\u00d7520 capture from Nov 28, 2026; the live gate count differs from the Friday shot.",
+      "credit_source": "https://www.linkedin.com/posts/khalil-henry-6b584b32_ever-wondered-how-many-bots-visit-your-website-activity-7512263385359675392-Pb1T",
+      "credit_note": "Verified Sat Nov 28, 2026: LinkedIn post under Khalil Henry, first-person \u201cI built a site that counts them, names them and puts them in a zoo,\u201d linking https://crawlerzoo.com. No handle used for the credit."
     }
   ],
   "posted_but_held": [
