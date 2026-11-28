@@ -29,7 +29,7 @@ The footer has the visible line: "Made this? Want it removed or credited differe
 
 ## Sign-up
 
-The form is below the first card (and below both folds). Headline is the required line. Email field (`email_address`), label (48px), 48px "Get the list" button, and a hidden `referrer` field set to the page URL plus `?ref=` (default `direct`). `SIGNUP_ENDPOINT` is https://app.kit.com/forms/10255637/subscriptions (Kit Free, owner: Dash, list address: hello@cleverdates.com). The form uses our markup and a fetch/XHR submit; thank-you copy is "Check your email to confirm." because double opt-in is on. If Kit returns `status: "quarantined"`, the page follows the guard URL instead of showing that thank-you. Full test result is in `/workspace/mason/small-odd-web-signup.md`.
+The form is below the first card (and below both folds). Headline is the required line. Email field (`email_address`), label (48px), 48px "Get the list" button, and a hidden `referrer` field set to the page URL plus `?ref=` (default `direct`). `SIGNUP_ENDPOINT` is https://app.kit.com/forms/10255637/subscriptions (Kit Free, owner: Dash, list address: hello@cleverdates.com). The form uses our markup and a fetch/XHR submit; thank-you copy is "Check your email to confirm." because double opt-in is on. If Kit returns `status: "quarantined"`, the page follows the guard URL instead of showing that thank-you. A line under the button says "You may get a quick I'm-not-a-robot check." Dash confirmed a normal-browser signup (hello+test3@, ?ref=test3) worked after one reCAPTCHA; Kit stored the Referrer and listed the subscriber as Unconfirmed on the form "Small Odd Web weekly". test1 and test2 never landed because this box was flagged. Do not submit the form from the box again. Full test result is in `/workspace/mason/small-odd-web-signup.md`.
 
 A Vale alert remains on the posted hook ("fall into a trap of infinite doors"). That wording is the post and the queue hook, so it was left as written.
 
@@ -37,13 +37,12 @@ A Vale alert remains on the posted hook ("fall into a trap of infinite doors"). 
 
 Preview URL: https://evanmack45.github.io/small-odd-web-preview/
 Repo: https://github.com/evanmack45/small-odd-web-preview
-Form-on commit: 9c8b6fc7ed2a950e657f46e49de0b2d992318e21
-Guard-URL follow-up: aab9a6a722df41f5725516ad3922c4add954a4a0 (this log is a later follow-up on main).
-Pages: main, path /, no CNAME. Live HTML and signup.js are byte-identical to the repo after `built aab9a6a`.
+Notice-line commit: ea58cba7919a299b480679875a0ebca438c06e5c (this log is a follow-up commit on main).
+Pages: main, path /, no CNAME. Build was `built ea58cba`. Live index.html is byte-identical to the repo. No form submissions were made from the box on this pass.
 
-Official measure.js on the live URL (Sat 11/28/2026, America/Chicago, form enabled):
-- 390: total 136, fold 47, screens 1.9, words/screen 72
-- 1280: total 136, fold 47, screens 1.8, words/screen 76
+Official measure.js on the live URL (Sat 11/28/2026, America/Chicago):
+- 390: total 143, fold 47, screens 1.9, words/screen 75
+- 1280: total 143, fold 47, screens 1.8, words/screen 79
 
 Shears sweep on the live URL:
 - fold prose 37 / 37 (cap 40) at 390 and 1280
@@ -51,14 +50,11 @@ Shears sweep on the live URL:
 - hero 0.616114 (390×520)
 - tapsFail 0, overflow 0, logo=svg-lockup
 
-Link-outs, all 200 after redirects: https://crawlerzoo.com/, https://x.com/smalloddweb, https://x.com/i/status/2126715608280821798. Footer mailto is hello@cleverdates.com. No dead links. No new curated posts (log still has only Crawler Zoo; live account still has 4 posts).
+visual-qa-gate: PASS (no P0). Out: /workspace/mason/scan-pass-qa/sow-preview-notice/. Lighthouse mobile: performance 100, accessibility 100, best-practices 100, SEO 66 (the noindex). LCP 1.4s, CLS 0, TBT 30ms, 107 KiB.
 
-visual-qa-gate: PASS (no P0). Out: /workspace/mason/scan-pass-qa/sow-preview-kit/. Lighthouse mobile: performance 100, accessibility 100, best-practices 100, SEO 66 (the noindex). LCP 1.4s, CLS 0, TBT 0ms, 107 KiB.
+Looked-at form-area shots:
+- /workspace/mason/scan-pass-shots/order-sow/v2d-form-390.png
+- /workspace/mason/scan-pass-shots/order-sow/v2d-form-1280.png
+- gate phone and desktop scroll100 shots in the out folder
 
-Looked-at shots:
-- /workspace/mason/scan-pass-shots/order-sow/v2c-live-390.png and v2c-live-1280.png (folds)
-- /workspace/mason/scan-pass-shots/order-sow/v2c-form-390.png and v2c-form-1280.png (enabled form)
-- /workspace/mason/scan-pass-shots/order-sow/v2c-thanks.png (thank-you state after the first live form test)
-- gate phone and desktop fold + scroll shots in the out folder
-
-The sign-up button is enabled. The thank-you shot shows “Check your email to confirm.” after the first test; that test's JSON body was `status: "quarantined"`, which is why the fetch handler was then changed to follow Kit's guard URL instead of showing thank-you in that case.
+The new line sits under the button: "You may get a quick I'm-not-a-robot check." The form stays enabled, and the redirect-to-guard behavior is unchanged. Go-live remains gated on a Shears PASS plus 6 or more curated cards.
